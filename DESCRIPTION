@@ -1,7 +1,7 @@
 Package: PhenStat
 Type: Package
 Title: Statistical analysis of phenotypic data
-Version: 2.45.0
+Version: 2.45.1
 Date: 2019-07-09
 Author: Natalja Kurbatova, Natasha Karp, Jeremy Mason, Hamed Haselimashhadi 
 Maintainer: Hamed Haselimashhadi <hamedhm@ebi.ac.uk>
@@ -13,3 +13,4 @@ License: file LICENSE
 NeedsCompilation: no
 Packaged: 2019-07-09 12:21:47 UTC; hamedhm
 biocViews: StatisticalMethod
+PackageStatus: Deprecated
